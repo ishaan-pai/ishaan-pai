@@ -5,11 +5,9 @@
 
 ↳ backend engineering focused
 
-↳ [hidden inventory](https://github.com/ishaan-pai/hidden-inventory)
-
 ↳ learning: **python, java, go**
 
-↳ currently working on: [Shopify Merchant Ops Agent](https://github.com/ishaan-pai/merchant-ops-agent)
+↳ currently working on: [C++ Performance Analysis Agent](https://github.com/ishaan-pai/C-Performance-Analysis-Agent)
 
 <h3 align="left">find me at:</h3>
 <p align="left">
